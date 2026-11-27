@@ -40,6 +40,7 @@ namespace Tyuiu.MarkovaVO.Sprint4.Task5.V4
                 for (int j = 0; j < columns; j++)
                 {
                     matrix[i,j] = rnd.Next(-4, 6);
+                    Console.Write($"{matrix[i, j]} ");
                 }
                 Console.WriteLine();
             }
@@ -49,7 +50,7 @@ namespace Tyuiu.MarkovaVO.Sprint4.Task5.V4
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                                  *");
             Console.WriteLine("*******************************************************************************");
 
-            Console.Write("Минимальный элемент в первом столбце массива: ");
+            Console.Write("Количество положительных элементов: ");
 
             int res = ds.Calculate(matrix);
             Console.WriteLine(res);
