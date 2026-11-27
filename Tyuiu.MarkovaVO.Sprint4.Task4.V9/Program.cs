@@ -64,7 +64,7 @@ namespace Tyuiu.MarkovaVO.Sprint4.Task4.V9
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                                  *");
             Console.WriteLine("*******************************************************************************");
 
-            Console.Write("Минимальный элемент в первом столбце массива: ");
+            Console.Write("Сумма четных элементов массива: ");
 
             int res = ds.Calculate(matrix);
             Console.WriteLine(res);
