@@ -12,8 +12,8 @@ namespace Tyuiu.MarkovaVO.Sprint4.Task5.V4
             Console.WriteLine("*******************************************************************************");
             Console.WriteLine("* Спринт #4                                                                   *");
             Console.WriteLine("* Тема: Двумерные массивы. (статический ввод)                                 *");
-            Console.WriteLine("* Задание #3                                                                  *");
-            Console.WriteLine("* Вариант #20                                                                 *");
+            Console.WriteLine("* Задание #5                                                                  *");
+            Console.WriteLine("* Вариант #4                                                                  *");
             Console.WriteLine("* Выполнила: Маркова Варвара Олеговна | ПИНб-26-1                             *");
             Console.WriteLine("*******************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                    *");

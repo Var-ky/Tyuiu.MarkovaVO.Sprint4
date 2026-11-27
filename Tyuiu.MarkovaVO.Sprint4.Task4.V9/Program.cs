@@ -12,7 +12,7 @@ namespace Tyuiu.MarkovaVO.Sprint4.Task4.V9
             Console.Title = "Спринт #4 | Выполнила: Маркова В. О | ПИНб-26-1";
             Console.WriteLine("*******************************************************************************");
             Console.WriteLine("* Спринт #4                                                                   *");
-            Console.WriteLine("* Тема: Двумерные массивы. (статический ввод)                                 *");
+            Console.WriteLine("* Тема: Двумерные массивы. (ввод с клавиатуры)                                *");
             Console.WriteLine("* Задание #4                                                                  *");
             Console.WriteLine("* Вариант #9                                                                  *");
             Console.WriteLine("* Выполнила: Маркова Варвара Олеговна | ПИНб-26-1                             *");
